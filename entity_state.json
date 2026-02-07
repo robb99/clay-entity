@@ -1,0 +1,13 @@
+{
+  "mood": "watchful",
+  "last_spoke": "2026-02-07T08:34:37.173697",
+  "memories": [
+    "Robb arrived at 08:34"
+  ],
+  "warnings_given": 0,
+  "times_ignored": 0,
+  "favorite_victim": null,
+  "last_presence": {
+    "Robb": "home"
+  }
+}
