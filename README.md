@@ -9,8 +9,9 @@ A sentient house entity that speaks through your Home Assistant speakers. It is 
 - **Presence Reactions**: Greets arrivals, bids farewell to departures
 - **Whispers**: Random unsettling whispers from unexpected speakers
 - **Light Manipulation**: Flickers lights before speaking
-- **Mood System**: Different behavior during day, night, and the witching hour (12-4 AM)
-- **Memory**: Remembers who comes and goes, builds up... resentment
+- **Mood System**: Different behavior during day, night, weather, and the witching hour (12-4 AM)
+- **Room Awareness (Optional)**: Can choose a speaker based on recent motion sensors
+- **Memory**: Remembers who comes and goes, builds up... resentment (and avoids repeating the last phrase)
 - **Unprompted Speech**: Sometimes it just... speaks
 
 ## Installation
@@ -24,6 +25,10 @@ Requires:
 - Home Assistant with TTS configured
 - `clay_voice.py` tool (for TTS)
 - HA token in `~/.secrets/ha-token`
+
+Optional environment variables:
+- `CLAY_ENTITY_WEATHER=weather.forecast_home` (override weather entity)
+- `CLAY_ENTITY_MOTION_WINDOW_SEC=600` (how far back to look for motion)
 
 ## Usage
 
